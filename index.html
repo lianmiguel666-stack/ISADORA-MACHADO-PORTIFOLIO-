@@ -6,24 +6,27 @@
 <title>Isadora Machado — design, moda e identidade visual</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Familjen+Grotesk:wght@400..700&family=Allura&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500..700&family=Kalam:wght@400;700&family=Josefin+Sans:wght@400..700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F5F2FA;
-  --paper:#FFFFFF;
-  --ink:#17151F;
-  --muted:#5E596E;
-  --line:rgba(23,21,31,.14);
-  --lav:#E6DEFA;
-  --green:#0F5E45;
+  --bg:#F8F4EB;
+  --paper:#FFFCF5;
+  --ink:#3A1A21;
+  --muted:#7A5D62;
+  --line:rgba(155,11,38,.18);
+  --lav:#F1E4DC;
+  --wine:#9B0B26;
+  --wine-d:#6E0619;
+  --rose:#C9708A;
+  --green:#9B0B26;
   --gold:#B8934A;
-  --yellow:#FFD45E;
-  --pink:#FF4F9A;
+  --yellow:#F4C7CF;
+  --pink:#C9708A;
   --pop:cubic-bezier(.34,1.56,.64,1);
   --out:cubic-bezier(.22,1,.36,1);
-  --serif:"Bodoni Moda",Didot,"Times New Roman",serif;
-  --sans:"Familjen Grotesk",system-ui,sans-serif;
-  --script:"Allura",cursive;
+  --serif:"Fredoka","Trebuchet MS",system-ui,sans-serif;
+  --sans:"Josefin Sans",system-ui,sans-serif;
+  --script:"Kalam","Segoe Print",cursive;
   --pad:clamp(1.15rem,4vw,3.2rem);
   --hh:76px;
 }
@@ -411,13 +414,157 @@ footer.site a:hover{color:var(--ink)}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
   html{scroll-behavior:auto}
 }
+
+/* ================= TEMA "CURRÍCULO": creme, vinho, renda, selo e flores ================= */
+.lace{height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24'%3E%3Cg fill='%239B0B26'%3E%3Crect y='5' width='20' height='14'/%3E%3Ccircle cx='10' cy='5' r='4.6'/%3E%3Ccircle cx='10' cy='19' r='4.6'/%3E%3Ccircle cx='0' cy='6' r='2.2'/%3E%3Ccircle cx='20' cy='6' r='2.2'/%3E%3Ccircle cx='0' cy='18' r='2.2'/%3E%3Ccircle cx='20' cy='18' r='2.2'/%3E%3C/g%3E%3Cg fill='%23F8F4EB'%3E%3Ccircle cx='5' cy='12' r='2.4'/%3E%3Ccircle cx='15' cy='12' r='2.4'/%3E%3Ccircle cx='10' cy='6.5' r='1.5'/%3E%3Ccircle cx='10' cy='17.5' r='1.5'/%3E%3Ccircle cx='0' cy='12' r='1'/%3E%3Ccircle cx='20' cy='12' r='1'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 50%/15px 18px}
+:focus-visible{outline-color:var(--wine)}
+::selection{background:var(--wine);color:var(--bg)}
+.v-title,.case h2,.index h2,.feat h2,.help h3{color:var(--wine);font-weight:600;letter-spacing:-.01em}
+.contact .v-title{color:var(--bg)}
+.v-title i,.case h2 i,.ld-name i,.index h2 i{font-style:normal;color:var(--rose)}
+.contact .v-title i{color:var(--yellow)}
+.xp-when,.index .n,.case-no,.portrait-wrap figcaption,.opened h3,.moods .capm,#curtain p,.lb-spin span,.about-pics .cap,.ribbon span{font-family:var(--script);font-style:normal}
+.xp-when{color:var(--wine);font-size:1.18rem}
+.opened h3{color:var(--wine)}
+.v-kicker{font-family:var(--script);font-size:1.25rem;color:var(--wine)}
+.contact .v-kicker{color:var(--yellow)!important}
+body{font-size:1.06rem}
+.v-lead,.case p,.about p,.lb-info p{line-height:1.7}
+
+/* cabeçalho com renda */
+.top{background:rgba(248,244,235,.93);border-bottom:0}
+.top::after{content:"";position:absolute;left:0;right:0;top:calc(100% - 9px);height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24'%3E%3Cg fill='%239B0B26'%3E%3Crect y='5' width='20' height='14'/%3E%3Ccircle cx='10' cy='5' r='4.6'/%3E%3Ccircle cx='10' cy='19' r='4.6'/%3E%3Ccircle cx='0' cy='6' r='2.2'/%3E%3Ccircle cx='20' cy='6' r='2.2'/%3E%3Ccircle cx='0' cy='18' r='2.2'/%3E%3Ccircle cx='20' cy='18' r='2.2'/%3E%3C/g%3E%3Cg fill='%23F8F4EB'%3E%3Ccircle cx='5' cy='12' r='2.4'/%3E%3Ccircle cx='15' cy='12' r='2.4'/%3E%3Ccircle cx='10' cy='6.5' r='1.5'/%3E%3Ccircle cx='10' cy='17.5' r='1.5'/%3E%3Ccircle cx='0' cy='12' r='1'/%3E%3Ccircle cx='20' cy='12' r='1'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 50%/15px 18px;pointer-events:none}
+.brand b{color:var(--wine)}
+.tabs a[aria-current="page"],.tabs a:hover{color:var(--wine)}
+.tabs .ind{background:var(--wine);height:2.5px}
+.cta{border-color:var(--wine);color:var(--wine)}
+.cta.dark{background:var(--wine);color:var(--bg)}
+.cta.dark:hover{background:var(--wine-d);border-color:var(--wine-d)}
+.cta.ghost:hover{background:var(--wine);color:var(--bg)}
+
+/* tela de carregamento creme com renda */
+#loader{background:var(--bg)}
+#loader::before,#loader::after{content:"";position:absolute;left:0;right:0;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24'%3E%3Cg fill='%239B0B26'%3E%3Crect y='5' width='20' height='14'/%3E%3Ccircle cx='10' cy='5' r='4.6'/%3E%3Ccircle cx='10' cy='19' r='4.6'/%3E%3Ccircle cx='0' cy='6' r='2.2'/%3E%3Ccircle cx='20' cy='6' r='2.2'/%3E%3Ccircle cx='0' cy='18' r='2.2'/%3E%3Ccircle cx='20' cy='18' r='2.2'/%3E%3C/g%3E%3Cg fill='%23F8F4EB'%3E%3Ccircle cx='5' cy='12' r='2.4'/%3E%3Ccircle cx='15' cy='12' r='2.4'/%3E%3Ccircle cx='10' cy='6.5' r='1.5'/%3E%3Ccircle cx='10' cy='17.5' r='1.5'/%3E%3Ccircle cx='0' cy='12' r='1'/%3E%3Ccircle cx='20' cy='12' r='1'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 50%/15px 18px}
+#loader::before{top:7vh}#loader::after{bottom:7vh}
+.ld-kick{font-family:var(--script);font-size:1.6rem;color:var(--wine);line-height:1;margin-bottom:-.6rem}
+.ld-name{font-family:var(--serif);font-weight:700;color:var(--bg);-webkit-text-stroke:.16em var(--wine);paint-order:stroke fill;letter-spacing:.01em}
+.ld-name i{color:var(--bg)}
+.tape{background:#fff;box-shadow:inset 0 0 0 2px var(--wine)}
+.tape-fill{background:var(--yellow)}
+.tape-ticks{background:repeating-linear-gradient(90deg,rgba(155,11,38,.85) 0 2px,transparent 2px 100%) 0 0/10% 20px repeat-x,repeating-linear-gradient(90deg,rgba(155,11,38,.6) 0 1.5px,transparent 1.5px 100%) 0 0/2% 11px repeat-x}
+.tape-num{color:var(--wine)}
+.ld-msg{font-family:var(--script);font-size:1.2rem;color:var(--wine);font-weight:400}
+#curtain{background:var(--wine)}
+#curtain p{color:var(--bg);font-size:1.9rem}
+
+/* abertura no estilo do currículo */
+.issue{border-color:var(--wine);color:var(--wine)}
+.hero-kick{font-family:var(--script);font-weight:700;color:var(--wine);font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1;margin-bottom:.2rem;opacity:0;transition:opacity .8s .2s}
+.ready .hero-kick{opacity:1}
+.mast{font-family:var(--serif);font-weight:700;color:var(--bg);font-size:clamp(3.4rem,9.4vw,8.4rem);line-height:.98;letter-spacing:0;-webkit-text-stroke:.15em var(--wine);paint-order:stroke fill;text-shadow:0 .07em 0 var(--wine)}
+.mast .row{padding:.14em .16em .2em;margin:-.14em -.16em -.06em}
+.mast i{font-style:normal}
+.pucpr{display:flex;align-items:baseline;gap:.6rem;margin-top:1rem;font-family:var(--script);color:var(--wine);font-size:clamp(1.3rem,2vw,1.6rem);opacity:0;transition:opacity .8s .45s}
+.pucpr b{font-weight:700}
+.pucpr span{font-family:var(--sans);color:var(--ink);font-size:.8em}
+.ready .pucpr{opacity:1}
+.hero p.sub{margin-top:1.2rem}
+
+/* selo com borda picotada */
+.stamp-w{position:relative;filter:drop-shadow(0 24px 22px rgba(110,6,25,.28))}
+.stamp{--r:9px;padding:calc(2.3*var(--r));background:var(--wine);
+  -webkit-mask:radial-gradient(var(--r),#0000 98%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r));
+          mask:radial-gradient(var(--r),#0000 98%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r))}
+.stamp img{width:100%;aspect-ratio:1/1.04;object-fit:cover;border-radius:16px}
+.portrait-wrap .stamp-w{opacity:0;scale:.88;rotate:-16deg;transition:opacity .8s .3s,scale 1s .3s var(--pop),rotate 1.3s .3s var(--pop)}
+.ready .portrait-wrap .stamp-w{opacity:1;scale:1;rotate:-7deg}
+.portrait-wrap .stamp-w:hover{rotate:-3deg}
+.about .stamp-w{rotate:3deg}
+.about .stamp img{aspect-ratio:306/474;object-position:50% 50%;border-radius:10px}
+
+/* flores prensadas e laço */
+.flor{position:absolute;z-index:3;pointer-events:none;transform-origin:50% 100%;animation:breeze 5s ease-in-out infinite;animation-delay:var(--fd,0s)}
+.flor svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 6px 6px rgba(58,26,33,.18))}
+@keyframes breeze{0%,100%{rotate:var(--a,0deg)}50%{rotate:calc(var(--a,0deg) + 4deg)}}
+.portrait-wrap .flor{opacity:0;transition:opacity .8s 1s}
+.ready .portrait-wrap .flor{opacity:1}
+.flor.f1{width:46%;aspect-ratio:120/200;left:-20%;top:-20%;--a:-24deg}
+.flor.f2{width:40%;aspect-ratio:120/200;right:-12%;top:40%;--a:-30deg}
+.flor.f3{width:34%;aspect-ratio:120/200;right:-10%;top:-14%;--a:20deg}
+.bow{position:absolute;z-index:4;width:clamp(64px,7vw,96px);aspect-ratio:120/140;transform-origin:50% 22%;animation:bow 3.6s ease-in-out infinite;filter:drop-shadow(0 10px 10px rgba(58,26,33,.25))}
+@keyframes bow{0%,100%{rotate:-6deg}50%{rotate:5deg}}
+
+/* faixa com renda */
+.ribbon-w{position:relative;margin-block:8px}
+.ribbon-w::before,.ribbon-w::after{content:"";position:absolute;left:0;right:0;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24'%3E%3Cg fill='%239B0B26'%3E%3Crect y='5' width='20' height='14'/%3E%3Ccircle cx='10' cy='5' r='4.6'/%3E%3Ccircle cx='10' cy='19' r='4.6'/%3E%3Ccircle cx='0' cy='6' r='2.2'/%3E%3Ccircle cx='20' cy='6' r='2.2'/%3E%3Ccircle cx='0' cy='18' r='2.2'/%3E%3Ccircle cx='20' cy='18' r='2.2'/%3E%3C/g%3E%3Cg fill='%23F8F4EB'%3E%3Ccircle cx='5' cy='12' r='2.4'/%3E%3Ccircle cx='15' cy='12' r='2.4'/%3E%3Ccircle cx='10' cy='6.5' r='1.5'/%3E%3Ccircle cx='10' cy='17.5' r='1.5'/%3E%3Ccircle cx='0' cy='12' r='1'/%3E%3Ccircle cx='20' cy='12' r='1'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 50%/15px 18px;z-index:1}
+.ribbon-w::before{top:-9px}.ribbon-w::after{bottom:-9px}
+.ribbon{background:var(--wine)}
+.ribbon::before{display:none}
+.ribbon .track{padding:1.35rem 0 1.2rem}
+.ribbon span{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+.ribbon-w .bow{right:6%;top:-34px}
+
+/* blocos */
+.index ol{border-top-color:var(--wine)}
+.index .n{color:var(--wine);font-size:1.3rem}
+.fcard .meta,.lbl,.shoe p,.facts,.kit-h,.moods,.case .facts{border-top-color:var(--wine)}
+.kit{border-radius:6px;box-shadow:0 18px 30px -26px rgba(110,6,25,.5)}
+.kit h3{color:var(--wine)}
+.kit-h{border-bottom-color:var(--wine)}
+.xp-row:first-child{border-top-color:var(--wine)}
+.xp-role b{color:var(--ink)}
+.xp-what li::before{background:var(--wine)}
+.q.gallery-f{background:var(--wine-d)}
+.lb-media{background:var(--lav)}
+.hands span{border-color:var(--wine);color:var(--wine)}
+.about .big{color:var(--wine);font-weight:600;position:relative;padding-left:1.4rem}
+.about .big::before{content:"\201C";position:absolute;left:-.3rem;top:-.55em;font-size:3.2em;color:var(--yellow);font-family:Georgia,serif;line-height:1}
+.moods h3,.help h3{color:var(--wine)}
+
+/* softwares */
+.soft{padding-bottom:clamp(3rem,6vw,4.5rem)}
+.soft-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 2rem;margin-bottom:1.8rem;padding-top:1.4rem;border-top:1px solid var(--wine)}
+.soft-head h3{font-family:var(--serif);font-weight:600;color:var(--wine);font-size:clamp(2rem,4vw,3rem);line-height:1}
+.soft-head p{max-width:52ch;color:var(--muted)}
+.soft-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.sgroup{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:1.3rem 1.3rem 1.4rem;box-shadow:0 18px 30px -26px rgba(110,6,25,.5)}
+.sgroup.big{grid-row:span 2}
+@media (max-width:1080px){.soft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sgroup h4{font-family:var(--script);font-weight:700;color:var(--wine);font-size:1.35rem;line-height:1.1;margin-bottom:.9rem}
+.sgroup h4 small{display:block;font-family:var(--sans);font-weight:600;font-size:.8rem;color:var(--muted);margin-top:.2rem}
+.apps{display:grid;gap:.6rem;list-style:none}
+.apps li{display:flex;align-items:center;gap:.8rem}
+.ico{flex:none;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:1.05rem;color:var(--bg);background:var(--wine);box-shadow:inset 0 0 0 2px rgba(255,255,255,.18);transition:transform .4s var(--pop)}
+.ico.r{background:var(--rose)}.ico.d{background:var(--wine-d)}.ico.c{background:#E9C9B8;color:var(--wine-d)}
+.apps li:hover .ico{transform:rotate(-8deg) scale(1.08)}
+.apps b{display:block;font-weight:700;line-height:1.15}
+.apps small{color:var(--muted);font-size:.86rem}
+.ai-note{margin-top:1.4rem;font-family:var(--script);font-size:1.3rem;color:var(--wine)}
+
+/* contato vinho com renda */
+.contact{position:relative;background:var(--wine)}
+.contact::before{content:"";position:absolute;left:0;right:0;top:-9px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24'%3E%3Cg fill='%239B0B26'%3E%3Crect y='5' width='20' height='14'/%3E%3Ccircle cx='10' cy='5' r='4.6'/%3E%3Ccircle cx='10' cy='19' r='4.6'/%3E%3Ccircle cx='0' cy='6' r='2.2'/%3E%3Ccircle cx='20' cy='6' r='2.2'/%3E%3Ccircle cx='0' cy='18' r='2.2'/%3E%3Ccircle cx='20' cy='18' r='2.2'/%3E%3C/g%3E%3Cg fill='%23F8F4EB'%3E%3Ccircle cx='5' cy='12' r='2.4'/%3E%3Ccircle cx='15' cy='12' r='2.4'/%3E%3Ccircle cx='10' cy='6.5' r='1.5'/%3E%3Ccircle cx='10' cy='17.5' r='1.5'/%3E%3Ccircle cx='0' cy='12' r='1'/%3E%3Ccircle cx='20' cy='12' r='1'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 50%/15px 18px}
+.contact .bow{right:5%;top:-26px}
+footer.site .script{font-family:var(--script);font-weight:700}
+.copy:hover{color:var(--wine)}
+@media (max-width:820px){
+  .flor.f1{left:-16%;top:-16%}
+  .flor.f2{right:-6%;top:44%}
+  .soft-grid{grid-template-columns:minmax(0,1fr)!important}
+  .sgroup.big{grid-row:auto}
+  .ribbon-w .bow,.contact .bow{width:56px}
+  .soft-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.flor,.bow{animation:none}}
 </style>
 </head>
 <body class="is-loading">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="flor" viewBox="0 0 120 200"><g fill="none" stroke="#6E7A3C" stroke-linecap="round"><path d="M62 200 C60 160 58 120 56 70" stroke-width="2.6"/><path d="M57 118 C44 100 34 86 26 62" stroke-width="1.8"/><path d="M58 98 C72 84 84 70 92 48" stroke-width="1.8"/><path d="M56 80 C50 66 46 50 44 30" stroke-width="1.5"/><path d="M57 140 C70 128 80 118 88 104" stroke-width="1.5"/></g><g fill="#8C9850"><path d="M60 170 C40 160 34 146 36 138 C48 146 56 156 60 170Z"/><path d="M61 152 C78 146 86 134 86 126 C74 132 66 140 61 152Z" fill="#A7AE63"/><path d="M57 112 C44 112 36 104 34 98 C46 100 52 104 57 112Z" fill="#A7AE63"/></g><circle cx="23.8" cy="59.4" r="3.5" fill="#7E2443"/><circle cx="27.6" cy="53.4" r="3.4" fill="#EBC0CD"/><circle cx="26.8" cy="58.7" r="3.0" fill="#A43E61"/><circle cx="33.6" cy="59.9" r="3.9" fill="#7E2443"/><circle cx="36.8" cy="53.0" r="3.4" fill="#7E2443"/><circle cx="18.4" cy="52.8" r="4.2" fill="#7E2443"/><circle cx="21.8" cy="54.8" r="3.0" fill="#EBC0CD"/><circle cx="31.5" cy="60.0" r="3.8" fill="#A43E61"/><circle cx="34.5" cy="61.2" r="2.6" fill="#7E2443"/><circle cx="23.3" cy="55.3" r="2.3" fill="#A43E61"/><circle cx="15.7" cy="56.2" r="3.8" fill="#DE97AE"/><circle cx="18.0" cy="52.2" r="2.8" fill="#A43E61"/><circle cx="24.0" cy="51.1" r="3.3" fill="#EBC0CD"/><circle cx="18.1" cy="56.2" r="3.1" fill="#EBC0CD"/><circle cx="30.1" cy="55.6" r="3.0" fill="#C76887"/><circle cx="31.6" cy="62.4" r="2.3" fill="#7E2443"/><circle cx="27.0" cy="47.4" r="4.0" fill="#C76887"/><circle cx="21.7" cy="61.4" r="3.2" fill="#DE97AE"/><circle cx="29.3" cy="57.2" r="2.7" fill="#7E2443"/><circle cx="37.3" cy="59.6" r="3.5" fill="#DE97AE"/><circle cx="24.2" cy="62.6" r="3.5" fill="#7E2443"/><circle cx="33.5" cy="53.6" r="3.4" fill="#DE97AE"/><circle cx="37.9" cy="59.7" r="2.5" fill="#A43E61"/><circle cx="14.6" cy="62.8" r="3.2" fill="#A43E61"/><circle cx="16.1" cy="58.6" r="4.0" fill="#DE97AE"/><circle cx="30.6" cy="51.8" r="3.0" fill="#C76887"/><circle cx="23.7" cy="51.8" r="1.1" fill="#F6E7D8"/><circle cx="26.2" cy="57.0" r="1.1" fill="#F6E7D8"/><circle cx="31.7" cy="62.4" r="1.1" fill="#F6E7D8"/><circle cx="38.4" cy="56.8" r="1.1" fill="#F6E7D8"/><circle cx="27.7" cy="59.1" r="1.1" fill="#F6E7D8"/><circle cx="30.9" cy="61.1" r="1.1" fill="#F6E7D8"/><circle cx="22.3" cy="53.6" r="1.1" fill="#F6E7D8"/><circle cx="35.1" cy="63.3" r="1.1" fill="#F6E7D8"/><circle cx="102.3" cy="41.3" r="3.7" fill="#DE97AE"/><circle cx="101.7" cy="38.3" r="3.9" fill="#EBC0CD"/><circle cx="85.7" cy="48.0" r="2.4" fill="#DE97AE"/><circle cx="94.6" cy="44.8" r="2.6" fill="#A43E61"/><circle cx="99.9" cy="49.3" r="2.4" fill="#EBC0CD"/><circle cx="94.1" cy="46.3" r="2.9" fill="#7E2443"/><circle cx="96.9" cy="45.9" r="3.0" fill="#C76887"/><circle cx="101.9" cy="41.7" r="3.1" fill="#7E2443"/><circle cx="100.1" cy="34.9" r="3.1" fill="#DE97AE"/><circle cx="90.3" cy="47.2" r="3.7" fill="#C76887"/><circle cx="80.9" cy="45.2" r="3.2" fill="#A43E61"/><circle cx="101.1" cy="41.7" r="2.5" fill="#EBC0CD"/><circle cx="102.2" cy="39.1" r="2.8" fill="#7E2443"/><circle cx="89.9" cy="39.3" r="2.9" fill="#A43E61"/><circle cx="88.5" cy="47.6" r="3.3" fill="#EBC0CD"/><circle cx="89.3" cy="48.0" r="3.8" fill="#A43E61"/><circle cx="96.3" cy="34.7" r="3.7" fill="#A43E61"/><circle cx="94.8" cy="51.0" r="3.7" fill="#7E2443"/><circle cx="94.2" cy="37.1" r="2.6" fill="#EBC0CD"/><circle cx="100.3" cy="42.1" r="4.1" fill="#C76887"/><circle cx="99.3" cy="42.3" r="2.6" fill="#A43E61"/><circle cx="84.8" cy="45.1" r="3.2" fill="#EBC0CD"/><circle cx="96.8" cy="37.9" r="3.5" fill="#7E2443"/><circle cx="94.0" cy="41.3" r="3.0" fill="#A43E61"/><circle cx="89.5" cy="44.3" r="1.1" fill="#F6E7D8"/><circle cx="93.1" cy="40.4" r="1.1" fill="#F6E7D8"/><circle cx="96.3" cy="33.7" r="1.1" fill="#F6E7D8"/><circle cx="87.5" cy="46.7" r="1.1" fill="#F6E7D8"/><circle cx="101.6" cy="41.3" r="1.1" fill="#F6E7D8"/><circle cx="92.9" cy="45.2" r="1.1" fill="#F6E7D8"/><circle cx="99.4" cy="52.2" r="1.1" fill="#F6E7D8"/><circle cx="92.7" cy="42.5" r="1.1" fill="#F6E7D8"/><circle cx="51.9" cy="18.9" r="3.5" fill="#C76887"/><circle cx="51.1" cy="34.0" r="2.2" fill="#7E2443"/><circle cx="33.7" cy="26.3" r="3.1" fill="#A43E61"/><circle cx="48.4" cy="24.4" r="2.7" fill="#C76887"/><circle cx="34.9" cy="27.9" r="2.9" fill="#EBC0CD"/><circle cx="42.6" cy="29.5" r="4.0" fill="#C76887"/><circle cx="54.1" cy="23.1" r="3.8" fill="#EBC0CD"/><circle cx="35.2" cy="32.7" r="3.2" fill="#EBC0CD"/><circle cx="51.0" cy="33.7" r="3.9" fill="#A43E61"/><circle cx="37.3" cy="22.4" r="2.5" fill="#A43E61"/><circle cx="35.4" cy="29.4" r="3.3" fill="#C76887"/><circle cx="42.3" cy="21.5" r="3.2" fill="#7E2443"/><circle cx="47.7" cy="26.8" r="2.6" fill="#7E2443"/><circle cx="47.2" cy="21.1" r="3.3" fill="#7E2443"/><circle cx="36.9" cy="30.7" r="3.2" fill="#EBC0CD"/><circle cx="47.9" cy="32.6" r="3.2" fill="#DE97AE"/><circle cx="40.4" cy="27.8" r="3.2" fill="#C76887"/><circle cx="56.7" cy="23.5" r="2.6" fill="#DE97AE"/><circle cx="48.4" cy="30.2" r="3.1" fill="#7E2443"/><circle cx="42.3" cy="22.5" r="2.6" fill="#C76887"/><circle cx="48.6" cy="18.5" r="2.5" fill="#C76887"/><circle cx="53.5" cy="35.5" r="4.1" fill="#A43E61"/><circle cx="46.0" cy="27.0" r="1.1" fill="#F6E7D8"/><circle cx="47.6" cy="26.9" r="1.1" fill="#F6E7D8"/><circle cx="44.6" cy="26.0" r="1.1" fill="#F6E7D8"/><circle cx="42.5" cy="18.0" r="1.1" fill="#F6E7D8"/><circle cx="41.5" cy="30.5" r="1.1" fill="#F6E7D8"/><circle cx="45.3" cy="28.8" r="1.1" fill="#F6E7D8"/><circle cx="43.1" cy="30.6" r="1.1" fill="#F6E7D8"/><circle cx="48.4" cy="65.8" r="3.0" fill="#EBC0CD"/><circle cx="51.8" cy="59.9" r="2.3" fill="#A43E61"/><circle cx="59.8" cy="63.6" r="2.7" fill="#7E2443"/><circle cx="60.3" cy="62.2" r="3.7" fill="#DE97AE"/><circle cx="62.1" cy="58.4" r="4.1" fill="#DE97AE"/><circle cx="63.2" cy="70.7" r="3.3" fill="#C76887"/><circle cx="58.7" cy="64.8" r="3.6" fill="#DE97AE"/><circle cx="61.0" cy="61.6" r="2.2" fill="#7E2443"/><circle cx="57.8" cy="62.1" r="3.9" fill="#7E2443"/><circle cx="56.7" cy="66.5" r="2.2" fill="#EBC0CD"/><circle cx="47.9" cy="68.1" r="3.4" fill="#7E2443"/><circle cx="52.4" cy="63.4" r="2.4" fill="#A43E61"/><circle cx="56.7" cy="67.1" r="4.1" fill="#C76887"/><circle cx="52.8" cy="63.3" r="3.1" fill="#A43E61"/><circle cx="55.8" cy="71.7" r="4.2" fill="#7E2443"/><circle cx="66.1" cy="64.7" r="3.3" fill="#A43E61"/><circle cx="52.3" cy="63.7" r="3.1" fill="#DE97AE"/><circle cx="52.8" cy="58.9" r="4.0" fill="#EBC0CD"/><circle cx="56.2" cy="65.8" r="1.1" fill="#F6E7D8"/><circle cx="57.3" cy="65.7" r="1.1" fill="#F6E7D8"/><circle cx="62.9" cy="59.7" r="1.1" fill="#F6E7D8"/><circle cx="64.0" cy="70.7" r="1.1" fill="#F6E7D8"/><circle cx="66.1" cy="63.2" r="1.1" fill="#F6E7D8"/><circle cx="63.9" cy="64.5" r="1.1" fill="#F6E7D8"/><circle cx="93.4" cy="96.7" r="2.3" fill="#DE97AE"/><circle cx="94.4" cy="95.4" r="2.8" fill="#A43E61"/><circle cx="88.4" cy="98.8" r="2.6" fill="#C76887"/><circle cx="84.8" cy="101.2" r="4.1" fill="#EBC0CD"/><circle cx="88.4" cy="100.9" r="4.0" fill="#A43E61"/><circle cx="88.9" cy="100.1" r="3.0" fill="#DE97AE"/><circle cx="87.6" cy="106.1" r="2.7" fill="#7E2443"/><circle cx="96.5" cy="103.8" r="2.5" fill="#EBC0CD"/><circle cx="90.0" cy="100.2" r="2.8" fill="#A43E61"/><circle cx="97.4" cy="103.9" r="3.9" fill="#A43E61"/><circle cx="84.5" cy="94.5" r="4.0" fill="#DE97AE"/><circle cx="89.7" cy="93.5" r="3.2" fill="#C76887"/><circle cx="87.8" cy="93.9" r="2.3" fill="#EBC0CD"/><circle cx="83.2" cy="95.2" r="3.8" fill="#A43E61"/><circle cx="95.4" cy="96.8" r="1.1" fill="#F6E7D8"/><circle cx="81.6" cy="97.3" r="1.1" fill="#F6E7D8"/><circle cx="95.8" cy="100.6" r="1.1" fill="#F6E7D8"/><circle cx="91.1" cy="94.6" r="1.1" fill="#F6E7D8"/></symbol><symbol id="laco" viewBox="0 0 120 140"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C21A3A"/><stop offset=".55" stop-color="#9B0B26"/><stop offset="1" stop-color="#6E0619"/></linearGradient></defs><g fill="url(#lg)"><path d="M56 46 C48 78 40 104 28 134 L42 128 L50 138 C58 106 62 80 61 48Z"/><path d="M64 46 C74 76 86 100 100 126 L87 124 L82 136 C72 104 66 80 59 48Z"/><path d="M60 38 C34 6 2 14 6 40 C10 62 42 54 60 46Z"/><path d="M60 38 C86 6 118 14 114 40 C110 62 78 54 60 46Z"/></g><g fill="none" stroke="#E04A66" stroke-width="2" stroke-linecap="round" opacity=".55"><path d="M54 40 C38 22 18 20 14 34"/><path d="M66 40 C82 22 102 20 106 34"/></g><rect x="51" y="34" width="18" height="17" rx="6" fill="#7A0619"/><rect x="54" y="37" width="7" height="4" rx="2" fill="#C21A3A" opacity=".7"/></symbol></svg>
 
 <div id="loader" role="status" aria-live="polite">
   <div class="ld">
     <div class="ld-face"><div class="ld-face-in" id="ldFaces"></div></div>
+    <div class="ld-kick">portfólio</div>
     <div class="ld-name">Isadora <i>Machado</i></div>
     <div class="tape" aria-hidden="true"><div class="tape-fill" id="tapeFill"></div><div class="tape-ticks"></div><span class="tape-num" id="tapeNum">0 cm</span></div>
     <div class="ld-msg" id="ldMsg">passando a linha na agulha</div>
@@ -449,8 +596,10 @@ footer.site a:hover{color:var(--ink)}
   <div class="hero wrap">
     <div>
       <div class="issue"><span>Portfólio 2026</span><span>Curitiba, Paraná</span><span>Design, moda e identidade visual</span></div>
+      <div class="hero-kick">Portfólio</div>
       <h1 class="mast"><span class="row"><span>Isadora</span></span><span class="row"><span><i>Machado</i></span></span></h1>
-      <p class="sub">Estudante de Design na PUCPR, com experiência em design de tênis na Lapupa, moda e modelagem na Faye Factory e identidade visual para marcas.</p>
+      <p class="pucpr"><b>Design PUCPR</b> 6º período <span>· Curitiba, PR</span></p>
+      <p class="sub">Designer em formação, com experiência em design e personalização de tênis na Lapupa, modelagem e estilo na Faye Factory, e branding e redes sociais para marcas.</p>
       <div class="row-cta">
         <a class="cta dark" href="#trabalhos">Ver trabalhos</a>
         <a class="cta ghost" href="#contato">Falar comigo</a>
@@ -458,7 +607,8 @@ footer.site a:hover{color:var(--ink)}
     </div>
     <div class="portrait-wrap">
       <figure>
-        <div class="frame-gold"><div class="mat"><img src="img/isadora.jpg" alt="Foto da Isadora, de cabelo ruivo e delineado gatinho"></div></div>
+        <div class="stamp-w"><div class="stamp"><img src="img/isadora-retrato.jpg" alt="Retrato da Isadora de perfil, com cabelo ruivo longo"></div></div>
+        <span class="flor f1"style="--fd:-1s" aria-hidden="true"><svg><use href="#flor"/></svg></span><span class="flor f2"style="--fd:-2.5s" aria-hidden="true"><svg><use href="#flor"/></svg></span>
         <figcaption>Isadora Machado dos Santos</figcaption>
       </figure>
       <span class="orbit" style="left:-14%;top:-5%;--d:1.2s;--fd:.2s"><span class="emo" data-k="0"></span><span class="say">passe o mouse nas carinhas</span></span>
@@ -467,9 +617,9 @@ footer.site a:hover{color:var(--ink)}
       <span class="orbit" style="left:-12%;bottom:28%;--d:1.65s;--fd:1.6s"><span class="emo" data-k="2"></span><span class="say">quando a linha embola</span></span>
     </div>
   </div>
-  <div class="ribbon" aria-hidden="true"><div class="track" data-marquee>
+  <div class="ribbon-w"><svg class="bow" aria-hidden="true"><use href="#laco"/></svg><div class="ribbon" aria-hidden="true"><div class="track" data-marquee>
     <span>Identidade visual</span><span>Design de tênis</span><span>Modelagem</span><span>Ficha técnica</span><span>Croqui</span><span>Social media</span><span>Aerógrafo</span><span>Design editorial</span><span>Crochê e bordado</span>
-  </div></div>
+  </div></div></div>
   <div class="index wrap">
     <h2>Sumário</h2>
     <ol>
@@ -513,7 +663,7 @@ footer.site a:hover{color:var(--ink)}
       <div><div class="case-no"><span class="emo" data-k="0"></span>Projeto 01</div><h2>Faye <i>Factory</i></h2></div>
       <div>
         <p>Marca de moda fitness onde trabalhei com costura, modelagem e ficha técnica. Também desenhei a identidade visual: letras de alto contraste recortadas, que se encaixam como peças de um molde, e uma estrela de quatro pontas em dourado.</p>
-        <dl class="facts"><div><dt>Cliente</dt><dd>Faye Factory</dd></div><div><dt>Período</dt><dd>Fevereiro a agosto de 2025</dd></div><div><dt>Papel</dt><dd>Identidade visual, costura e modelagem</dd></div><div><dt>Entregas</dt><dd>Logotipo, sacola, ficha técnica</dd></div></dl>
+        <dl class="facts"><div><dt>Cliente</dt><dd>Faye Factory</dd></div><div><dt>Período</dt><dd>Fevereiro a agosto de 2025</dd></div><div><dt>Papel</dt><dd>Modelista, estilista e identidade visual</dd></div><div><dt>Entregas</dt><dd>Logotipo, sacola, ficha técnica</dd></div></dl>
       </div>
     </div>
     <div class="case-media">
@@ -589,14 +739,49 @@ footer.site a:hover{color:var(--ink)}
     <p class="v-lead">Trabalho, formação e as ferramentas que uso no dia a dia, do digital à máquina de costura.</p>
   </div>
   <div class="xp wrap">
-    <div class="xp-row"><div class="xp-when">Novembro de 2026 até hoje</div><div class="xp-role"><b>WinAudio</b><span>Social media e design</span></div><div class="xp-what"><ul><li>Criação de posts e conteúdo digital</li><li>Design de peças para redes sociais</li></ul></div><span class="emo" data-k="0"></span></div>
-    <div class="xp-row"><div class="xp-when">Setembro de 2025 a agosto de 2026</div><div class="xp-role"><b>Lapupa</b><span>Design e personalização de tênis</span></div><div class="xp-what"><ul><li>Projetos de tênis corporativos e autorais</li><li>Todos os processos manuais de fabricação</li><li>Pintura no aerógrafo em material que não é plano</li></ul></div><span class="emo" data-k="2"></span></div>
-    <div class="xp-row"><div class="xp-when">Fevereiro a agosto de 2025</div><div class="xp-role"><b>Faye Factory</b><span>Moda fitness</span></div><div class="xp-what"><ul><li>Costura e modelagem</li><li>Criação de fichas técnicas</li><li>Identidade visual da marca</li></ul></div><span class="emo" data-k="1"></span></div>
-    <div class="xp-row"><div class="xp-when">2024 a 2028</div><div class="xp-role"><b>Design, PUCPR</b><span>Pontifícia Universidade Católica do Paraná</span></div><div class="xp-what"><ul><li>Graduação em andamento</li><li>Identidade visual, editorial e design digital</li></ul></div><span class="emo" data-k="5"></span></div>
-    <div class="xp-row"><div class="xp-when">2024 a 2025</div><div class="xp-role"><b>Escola Viva Avante</b><span>Corte, costura e modelagem</span></div><div class="xp-what"><ul><li>Máquina reta, overloque e galoneira</li><li>Enfesto, corte e modelagem</li></ul></div><span class="emo" data-k="3"></span></div>
+    <div class="xp-row"><div class="xp-when">Atualmente</div><div class="xp-role"><b>Freelancer</b><span>Branding, vídeo e redes sociais</span></div><div class="xp-what"><ul><li>Branding, filmmaker e edição de vídeos</li><li>Criação de posts e gerenciamento de redes sociais</li><li>Artes autorais</li><li>Clientes: Metamorfose (aulas de corte e costura), Telesom, WinAudio e Baunny</li></ul></div><span class="emo" data-k="0"></span></div>
+    <div class="xp-row"><div class="xp-when">Setembro de 2025 a agosto de 2026</div><div class="xp-role"><b>Lapupa</b><span>Personalização artística de tênis</span></div><div class="xp-what"><ul><li>Projetos de tênis corporativos e autorais</li><li>Todos os processos manuais de fabricação</li><li>Pintura no aerógrafo em material que não é plano</li></ul></div><span class="emo" data-k="2"></span></div>
+    <div class="xp-row"><div class="xp-when">Fevereiro a agosto de 2025</div><div class="xp-role"><b>Faye Factory</b><span>Modelista e estilista, em parceria com outras marcas</span></div><div class="xp-what"><ul><li>Modelagem e estilo</li><li>Criação de fichas técnicas</li><li>Identidade visual da marca</li></ul></div><span class="emo" data-k="1"></span></div>
+    <div class="xp-row"><div class="xp-when">2024 até hoje</div><div class="xp-role"><b>Design, PUCPR</b><span>Pontifícia Universidade Católica do Paraná</span></div><div class="xp-what"><ul><li>Graduação em andamento, 6º período</li><li>Identidade visual, editorial e design digital</li></ul></div><span class="emo" data-k="5"></span></div>
+    <div class="xp-row"><div class="xp-when">2024 a 2025</div><div class="xp-role"><b>Viva Avante</b><span>Formação em corte, costura e modelagem</span></div><div class="xp-what"><ul><li>Máquina reta, overloque e galoneira</li><li>Enfesto, corte e modelagem</li></ul></div><span class="emo" data-k="3"></span></div>
+  </div>
+  <div class="soft wrap">
+    <div class="soft-head"><h3>Softwares</h3><p>Para edição de fotos e vídeos, campanhas, direção de arte, identidade visual, presença digital, mockups realistas, animações, ilustrações e pôsteres.</p></div>
+    <div class="soft-grid">
+      <div class="sgroup big"><h4>Pacote Adobe<small>imagem, vetor, vídeo e layout</small></h4><ul class="apps">
+        <li><span class="ico">Ps</span><span><b>Photoshop</b><small>tratamento, montagem e mockups</small></span></li>
+        <li><span class="ico">Ai</span><span><b>Illustrator</b><small>logotipos, vetores e ilustração</small></span></li>
+        <li><span class="ico">Pr</span><span><b>Premiere Pro</b><small>edição de vídeo</small></span></li>
+        <li><span class="ico">Id</span><span><b>InDesign</b><small>editorial, catálogos e portfólios</small></span></li>
+        <li><span class="ico">Ae</span><span><b>After Effects</b><small>motion e animação de marca</small></span></li>
+        <li><span class="ico">Lr</span><span><b>Lightroom</b><small>cor e tratamento de fotos</small></span></li>
+        <li><span class="ico d">Cc</span><span><b>Creative Cloud</b><small>arquivos, fontes e bibliotecas</small></span></li>
+      </ul></div>
+      <div class="sgroup"><h4>6 anos de experiência<small>conteúdo e ilustração</small></h4><ul class="apps">
+        <li><span class="ico r">Pc</span><span><b>Procreate</b><small>ilustração e croqui digital</small></span></li>
+        <li><span class="ico r">Cv</span><span><b>Canva</b><small>posts, apresentações e peças rápidas</small></span></li>
+        <li><span class="ico r">Cp</span><span><b>CapCut</b><small>reels, cortes e legendas</small></span></li>
+      </ul></div>
+      <div class="sgroup"><h4>Interface e motion<small>telas, protótipos e animação</small></h4><ul class="apps">
+        <li><span class="ico">Fg</span><span><b>Figma</b><small>telas de app e protótipos</small></span></li>
+        <li><span class="ico">Mo</span><span><b>Motion</b><small>animações e títulos</small></span></li>
+        <li><span class="ico c">Fr</span><span><b>Adobe Express</b><small>conteúdo social em escala</small></span></li>
+      </ul></div>
+      <div class="sgroup"><h4>Moda e modelagem<small>do molde à ficha técnica</small></h4><ul class="apps">
+        <li><span class="ico d">Au</span><span><b>Audaces</b><small>modelagem e encaixe digital</small></span></li>
+        <li><span class="ico d">3D</span><span><b>CLO 3D</b><small>peças e caimento em 3D</small></span></li>
+        <li><span class="ico d">Ft</span><span><b>Fichas técnicas</b><small>Illustrator e planilhas</small></span></li>
+      </ul></div>
+      <div class="sgroup"><h4>Inteligência artificial<small>imagem, vídeo e ideias</small></h4><ul class="apps">
+        <li><span class="ico c">Ff</span><span><b>Adobe Firefly</b><small>preenchimento e geração de imagem</small></span></li>
+        <li><span class="ico c">Ge</span><span><b>Gemini</b><small>pesquisa e roteiros</small></span></li>
+        <li><span class="ico c">Gp</span><span><b>ChatGPT</b><small>textos, legendas e briefings</small></span></li>
+      </ul></div>
+    </div>
+    <p class="ai-note">Manipulação de imagens e vídeos com IA, agilidade e perfeccionismo.</p>
   </div>
   <div class="kits wrap">
-    <div class="kit"><div class="kit-h"><h3>Digital</h3><span class="emo" data-k="2"></span></div><ul><li>Photoshop<small>tratamento</small></li><li>Illustrator<small>identidade</small></li><li>Procreate<small>ilustração</small></li><li>Canva<small>conteúdo</small></li><li>Mockups realistas<small>apresentação</small></li><li>Edição de vídeo<small>redes</small></li><li>Inglês<small>intermediário</small></li></ul></div>
+    <div class="kit"><div class="kit-h"><h3>Digital</h3><span class="emo" data-k="2"></span></div><ul><li>Direção de arte<small>campanhas</small></li><li>Identidade visual<small>branding</small></li><li>Mockups realistas<small>apresentação</small></li><li>Edição de vídeo<small>filmmaker</small></li><li>Gestão de redes<small>presença digital</small></li><li>Pôsteres<small>impressos</small></li><li>Inglês<small>intermediário</small></li></ul></div>
     <div class="kit"><div class="kit-h"><h3>Moda</h3><span class="emo" data-k="1"></span></div><ul><li>Modelagem<small>molde</small></li><li>Enfesto e corte<small>produção</small></li><li>Ficha técnica<small>indústria</small></li><li>Croqui<small>desenho</small></li><li>Figurino<small>teatro</small></li><li>Crochê e bordado<small>artesanal</small></li></ul></div>
     <div class="kit"><div class="kit-h"><h3>Artístico</h3><span class="emo" data-k="4"></span></div><ul><li>Aerógrafo<small>pintura</small></li><li>Pintura em couro<small>tênis e acessórios</small></li><li>Aquarela<small>ilustração</small></li><li>Escultura e modelagem<small>volume</small></li><li>Colagem digital<small>composição</small></li><li>Adesivagem e estêncil<small>aplicação</small></li></ul></div>
   </div>
@@ -610,11 +795,12 @@ footer.site a:hover{color:var(--ink)}
   </div>
   <div class="about wrap">
     <div class="about-pics">
-      <div class="frame-gold"><div class="mat"><img src="img/pontilhismo.jpg" alt="Retrato em pontilhismo feito pela Isadora" loading="lazy"></div></div>
+      <div class="stamp-w"><div class="stamp"><img src="img/pontilhismo.jpg" alt="Retrato em pontilhismo feito pela Isadora" loading="lazy"></div></div>
+      <span class="flor f3"style="--fd:-1.6s" aria-hidden="true"><svg><use href="#flor"/></svg></span>
       <p class="cap">Retrato em pontilhismo, nanquim sobre papel</p>
     </div>
     <div>
-      <p class="big">Me encontrei no Design porque criar e estar em constante aprendizado é o que me motiva, no trabalho e na vida.</p>
+      <p class="big">Me encontrei no design pois criar e estar em constante mudança e evolução preenche minha vida profissional e pessoal.</p>
       <p>Tenho facilidade com trabalhos manuais e levo para cada projeto minha visão criativa, minhas habilidades e um bom tanto de perfeccionismo. Transito entre o digital e o feito à mão: da identidade visual de uma marca à modelagem de uma peça, da pintura de um tênis a uma capa de livro.</p>
       <div class="hands"><span>Escultura</span><span>Aerógrafo</span><span>Pintura em couro</span><span>Aquarela</span><span>Crochê</span><span>Bordado</span><span>Artesanato</span></div>
       <div class="moods">
@@ -643,7 +829,7 @@ footer.site a:hover{color:var(--ink)}
     <div class="tags">
       <div class="htag-w"><a class="htag" style="--sd:0s" href="https://wa.me/5541999865362?text=Oi%2C%20Isadora!%20Vi%20seu%20portf%C3%B3lio." target="_blank" rel="noopener"><span class="emo" data-k="0"></span><b>WhatsApp</b><span>41 99986-5362</span><em>Resposta mais rápida</em><span class="go">Abrir conversa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
       <div class="htag-w"><a class="htag" style="--sd:-2s" href="https://www.linkedin.com/in/isadora-machado-2509bb42b" target="_blank" rel="noopener"><span class="emo" data-k="3"></span><b>LinkedIn</b><span>Isadora Machado</span><em>Experiência e formação</em><span class="go">Conectar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
-      <div class="htag-w"><a class="htag" style="--sd:-4s" href="mailto:isadora.mdesign@gmail.com"><span class="emo" data-k="1"></span><b>E-mail</b><span>isadora.mdesign@gmail.com</span><em>Propostas e vagas</em><span class="go">Escrever e-mail <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
+      <div class="htag-w"><a class="htag" style="--sd:-4s" href="mailto:dora.mds12@gmail.com"><span class="emo" data-k="1"></span><b>E-mail</b><span>dora.mds12@gmail.com</span><em>Propostas e vagas</em><span class="go">Escrever e-mail <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></div>
     </div>
     <div class="help">
       <h3>Como posso ajudar</h3>
@@ -745,11 +931,11 @@ const P=[
 ];
 const byId=id=>P.findIndex(p=>p.id===id);
 const F=[
- {k:'all',name:'Todos os trabalhos',tab:'Tudo',c:'#17151F',tc:'#F5F2FA',e:0},
- {k:'identidade',name:'Identidade e editorial',tab:'Identidade e editorial',c:'#FFE08A',e:1},
- {k:'tenis',name:'Design de tênis',tab:'Design de tênis',c:'#BDF6F9',e:2},
- {k:'moda',name:'Moda e figurino',tab:'Moda e figurino',c:'#FFC2DC',e:5},
- {k:'arte',name:'Arte e ilustração',tab:'Arte e ilustração',c:'#D8C6FA',e:3}
+ {k:'all',name:'Todos os trabalhos',tab:'Tudo',c:'#9B0B26',tc:'#F8F4EB',e:0},
+ {k:'identidade',name:'Identidade e editorial',tab:'Identidade e editorial',c:'#F3D9CC',e:1},
+ {k:'tenis',name:'Design de tênis',tab:'Design de tênis',c:'#EBC3CB',e:2},
+ {k:'moda',name:'Moda e figurino',tab:'Moda e figurino',c:'#F4E3C4',e:5},
+ {k:'arte',name:'Arte e ilustração',tab:'Arte e ilustração',c:'#DCC3D2',e:3}
 ];
 const inF=(p,k)=>k==='all'||p.f.split(' ').includes(k);
 
@@ -875,7 +1061,7 @@ function show(name,instant){
   const swap=()=>{ views.forEach(x=>x.classList.toggle('on',x===v)); tabs.forEach(t=>t.toggleAttribute('aria-current',t.getAttribute('href')==='#'+name)); tabs.forEach(t=>{ if(t.hasAttribute('aria-current')) t.setAttribute('aria-current','page'); }); scrollTo({top:0,behavior:'instant'}); moveInd(); currentView=name; document.title=(name==='inicio'?'Isadora Machado — design, moda e identidade visual':`${v.dataset.name} — Isadora Machado`); };
   if(instant||reduce||!currentView){ swap(); return; }
   if(busy){ swap(); return; }
-  busy=true; const k=+v.dataset.k||0; curtain.style.setProperty('--cc',EMO[k][1]); cTitle.textContent=v.dataset.name;
+  busy=true; const k=+v.dataset.k||0; cTitle.textContent=v.dataset.name;
   const imgs=[...cf.children]; let j=k; const ft=setInterval(()=>{imgs.forEach((x,i)=>x.classList.toggle('on',i===j)); j=(j+1)%imgs.length;},110);
   curtain.classList.remove('outc'); curtain.classList.add('in');
   setTimeout(()=>{ swap(); curtain.classList.remove('in'); curtain.classList.add('outc'); setTimeout(()=>{clearInterval(ft); curtain.classList.remove('outc'); busy=false;},520); },560);
@@ -899,7 +1085,7 @@ route();
 const ld=document.getElementById('loader'), ldF=document.getElementById('ldFaces'), fill=document.getElementById('tapeFill'), num=document.getElementById('tapeNum'), msg=document.getElementById('ldMsg');
 ldF.innerHTML=EMO.map(([n])=>`<img src="${face(n)}" alt="">`).join('');
 const lf=[...ldF.children]; let fi=0;
-function nextFace(){ lf.forEach((x,j)=>x.classList.toggle('on',j===fi)); ld.style.setProperty('--bgc',EMO[fi][1]); fi=(fi+1)%EMO.length; }
+function nextFace(){ lf.forEach((x,j)=>x.classList.toggle('on',j===fi)); fi=(fi+1)%EMO.length; }
 nextFace(); const faceT=setInterval(nextFace,reduce?600:360);
 const msgs=['passando a linha na agulha','tirando as medidas','cortando o molde','montando as pastas','pendurando os quadros','pronto!'];
 const assets=['isadora','faye-sacola','livro-lobos','tenis-gt3','faye-escuro','pintura'].map(im).concat(EMO.map(([n])=>face(n)));
